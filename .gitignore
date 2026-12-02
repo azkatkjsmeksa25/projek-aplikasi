@@ -1,0 +1,14 @@
+# File hasil build / paket (bukan source code)
+main.exe
+*.exe
+*.spec
+build/
+dist/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# File lokal & rahasia — jangan pernah diunggah
+.env
+*.log
