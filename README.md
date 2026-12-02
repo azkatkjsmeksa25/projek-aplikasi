@@ -4,7 +4,7 @@ Aplikasi berbasis **Python + Tkinter** yang membantu siswa memilih laptop sesuai
 
 Projek ini dibuat untuk mata pelajaran pilihan **Pemrograman Python** di SMKN 1 Kediri (Tahun Pelajaran 2026/2027).
 
-> **Catatan sebelum mengumpulkan:** ganti semua bagian bertanda `[ ... ]` di bawah dengan data diri dan tautanmu sendiri.
+> **Catatan sebelum mengumpulkan:** isi sendiri bagian bertanda `[ ... ]` yang tersisa, yaitu tautan video setelah unggah, dan lengkapi `AI_LOG.md` bagian B sesuai pengalaman AI-mu.
 
 ## Fitur Utama
 
@@ -67,9 +67,9 @@ pyinstaller --onefile --noconsole main.py
 
 ## Pembuat
 
-- **Nama lengkap:** `[NAMA LENGKAP]`
-- **Kelas:** `[KELAS]`
-- **Nomor absen:** `[NOMOR ABSEN]`
+- **Nama lengkap:** M. Azka Itmanuniam Al Chaesaro
+- **Kelas:** XI TKJ 1
+- **Nomor absen:** 19
 - **Akun GitHub:** [azkatkjsmeksa25](https://github.com/azkatkjsmeksa25)
 - **Repository:** [projek-aplikasi](https://github.com/azkatkjsmeksa25/projek-aplikasi)
 
@@ -77,7 +77,7 @@ pyinstaller --onefile --noconsole main.py
 
 `[TAUTAN VIDEO YOUTUBE / GOOGLE DRIVE — isi setelah unggah]`
 
-Judul video: `PROJEK PYTHON - [Nama Lengkap] - [Kelas] - Aplikasi Rekomendasi Laptop untuk Belajar`
+Judul video: `PROJEK PYTHON - M. Azka Itmanuniam Al Chaesaro - XI TKJ 1 - Aplikasi Rekomendasi Laptop untuk Belajar`
 
 ## Catatan
 
